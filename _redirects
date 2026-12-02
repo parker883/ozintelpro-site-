@@ -1,12 +1,9 @@
 # Where each marketplace button goes.
-# Today every one shows the "opening soon" page.
-# When Ravi gives you the secure TaxCentive links, replace the address on each line
-# and change "200" to "302!", for example:
-#   /portal/investor  https://taxcentiveneo.ozintelpro.com/...  302!
-/launch                    https://taxcentiveneo.ozintelpro.com/users/Login  302!
-/portal/investor           https://taxcentiveneo.ozintelpro.com/users/Login  302!
-/portal/fund-manager       https://taxcentiveneo.ozintelpro.com/users/Login  302!
-/portal/property-manager   https://taxcentiveneo.ozintelpro.com/users/Login  302!
+# Dec 1, 2026: all marketplace buttons now go to our own marketplace (market.ozintelpro.com).
+/launch                    https://market.ozintelpro.com/  302!
+/portal/investor           https://market.ozintelpro.com/  302!
+/portal/fund-manager       https://market.ozintelpro.com/  302!
+/portal/property-manager   https://market.ozintelpro.com/  302!
 /advisors.html             /                  301
 /assistant                 /                  302
 /netlify/*                 /404.html          404!
