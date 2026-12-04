@@ -12,7 +12,7 @@
     '<span class="eyebrow">Contact us</span><h3 id="contact-h">Email the OZ Intel Pro team</h3>'+
     '<div class="contact-addr"><span>'+EMAIL+'</span><button type="button" class="contact-copy">Copy</button></div>'+
     '<div class="contact-btns">'+links.map(function(l){return '<a class="btn '+(l[2]==='gmail'?'btn-primary':'btn-outline')+'" href="'+l[1]+'"'+(l[2]?' target="_blank" rel="noopener"':'')+'>'+l[0]+'</a>';}).join('')+'</div>'+
-    '<small>We'll get back to you as soon as we can.</small>';
+    '<small>We\'ll get back to you as soon as we can.</small>';
   document.body.appendChild(dlg);
   var copyBtn=dlg.querySelector('.contact-copy');
   copyBtn.addEventListener('click',function(){
