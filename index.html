@@ -27,21 +27,77 @@
 </div>
 </header>
 <main id="main">
-<section class="hero"><div class="wrap hero-grid">
-<div class="hero-copy">
-<span class="eyebrow">Opportunity Zone Intelligence</span>
-<h1>Turn Capital Gains Into Long-Term, Tax-Advantaged Wealth</h1>
-<p class="lede">OZ Intel Pro brings decades of tax incentive expertise into one platform. Map Opportunity Zones under both the original program and the new OZ 2.0 rules, explore OZ properties, and connect with the brokers and owners behind them.</p>
-<div class="btns"><a class="btn btn-primary" href="/launch">Launch Marketplace</a><a class="btn btn-outline" href="mailto:info@ozintelpro.com">Contact Us</a></div>
+<section class="hero"><div class="wrap">
+<div class="hero-copy" style="flex:none;max-width:780px">
+<span class="eyebrow">The Opportunity Zone 2.0 marketplace</span>
+<h1>Where OZ 2.0 properties meet investors with gains to place</h1>
+<p class="lede" style="max-width:640px">Every listing is screened against both the original OZ map and the new OZ 2.0 tracts that take effect January 1, 2027, so you can see exactly where a property sits before you make a call.</p>
 </div>
-<div class="hero-visual"><figure class="chat-card" aria-label="Example conversation with the OZ Assistant">
-<div class="chat-top"><span class="chat-dot" aria-hidden="true"></span>OZ Assistant<span class="chat-tag">Example</span></div>
-<div class="bubble user">"I just sold stock with a $1.8M gain. What are my Opportunity Zone options?"</div>
-<div class="bubble bot">You generally have <b>180 days</b> from the sale to invest the gain in a Qualified Opportunity Fund. Timing matters right now: investments made on or after <b>January 1, 2027</b> fall under OZ 2.0, which defers the gain for up to five years, adds a 10% basis step-up at five years, and can make appreciation tax-free after ten. A CPA can confirm how this applies to you.</div>
-<div class="bubble user muted">"What's the difference between OZ 1.0 and OZ 2.0?"</div>
-<figcaption>General information, not tax advice.</figcaption>
-</figure></div>
+<div class="grid-3 paths" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr));margin-top:40px">
+<div class="card"><span class="kicker">INVESTORS AND ADVISORS</span><h3>Find OZ properties for your 2026 gains</h3>
+<ul class="path-list"><li>Browse properties screened for OZ 1.0 and OZ 2.0</li><li>See every listing on the map, with tract lines</li><li>Estimate your OZ benefit with the calculator</li></ul>
+<p class="path-fine">Always free for investors.</p>
+<div class="btns" style="margin-top:auto"><a class="btn btn-primary" href="/launch">Browse the marketplace</a></div></div>
+<div class="card"><span class="kicker">BROKERS AND PROPERTY OWNERS</span><h3>List your OZ property in front of investors</h3>
+<ul class="path-list"><li>Free OZ 1.0 and 2.0 check on any address</li><li>Your listing seen by investors with capital gains</li><li>Inquiries come straight to you</li></ul>
+<p class="path-fine">Listings added before March 31, 2027 lock in $49/month, and our first 50 properties are free until then. New listings after March 31 are $99/month. <a href="/brokers.html#pricing">See pricing</a></p>
+<div class="btns" style="margin-top:auto"><a class="btn btn-primary" href="https://market.ozintelpro.com/submit.html?src=site-home">List a property</a><a class="btn btn-light" href="https://market.ozintelpro.com/?src=site-home-check">Check an address</a></div></div>
+</div>
 </div></section>
+<section class="section oz-teaser" aria-labelledby="teaser-h" style="padding-top:0"><div class="wrap teaser-grid">
+<div class="teaser-copy">
+<span class="eyebrow">Sneak peek: OZ calculator</span>
+<h2 id="teaser-h">What could an Opportunity Zone do with your gain?</h2>
+<p class="lede">Enter a gain to see a quick estimate. The full calculator, with your state, year by year detail and an OZ 1.0 vs 2.0 comparison, is free inside the marketplace.</p>
+<p class="path-fine">Illustrative estimate only, not tax advice. Uses the top federal rate on long term gains (20% plus 3.8%) and assumes 7% annual growth for ten years. Your CPA can tell you how this applies to you.</p>
+</div>
+<div class="card calc-card">
+<div class="calc-row">
+<div><label for="tg">Capital gain</label><input id="tg" inputmode="numeric" value="1,000,000"></div>
+<div><label for="ty">When did you sell?</label><select id="ty"><option value="2026">In 2026</option><option value="2027">In 2027</option></select></div>
+</div>
+<div class="calc-out">
+<div><span>Federal tax you could defer</span><b id="to1">$238,000</b></div>
+<div><span>Potential tax free growth after 10 years</span><b id="to2">$967,000</b></div>
+</div>
+<div class="calc-locked">
+<table aria-hidden="true"><tr><th>Year</th><th>Investment value</th><th>Basis step up</th><th>Tax due</th></tr><tr><td>2027</td><td>$1,000,000</td><td>$0</td><td>$0</td></tr><tr><td>2032</td><td>$1,402,552</td><td>$100,000</td><td>$214,200</td></tr><tr><td>2037</td><td>$1,967,151</td><td>n/a</td><td>$0</td></tr></table>
+<div class="calc-lock"><p>See your full breakdown, with your state and OZ 1.0 vs 2.0</p><a class="btn btn-primary" href="/launch">Sign up free to unlock</a></div>
+</div>
+<p class="path-fine" id="tnote">Gains from 2026 invested on or after January 1, 2027 fall under OZ 2.0.</p>
+</div>
+</div></section>
+<script>
+(function(){var g=document.getElementById('tg'),y=document.getElementById('ty');if(!g)return;
+function n(){return parseFloat(String(g.value).replace(/[^0-9.]/g,''))||0}
+function m(x){return '$'+Math.round(x).toLocaleString('en-US')}
+function c(){var v=n();document.getElementById('to1').textContent=m(v*0.238);document.getElementById('to2').textContent=m(v*(Math.pow(1.07,10)-1));document.getElementById('tnote').hidden=y.value!=='2026'}
+g.addEventListener('input',c);y.addEventListener('change',c);g.addEventListener('blur',function(){g.value=n().toLocaleString('en-US')});c();})();
+</script>
+<style>
+.oz-teaser h2{font-size:clamp(28px,3.4vw,40px);line-height:1.15;margin:10px 0 14px}
+.teaser-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:40px;align-items:start}
+.teaser-copy{display:flex;flex-direction:column;gap:14px}
+.calc-row,.calc-out{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.calc-card label{display:block;font-size:13px;font-weight:600;color:var(--ink);margin-bottom:6px}
+.calc-card input,.calc-card select{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+.calc-out div{background:rgba(255,255,255,.04);border-radius:10px;padding:14px}
+.calc-out span{display:block;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.calc-out b{display:block;font-family:var(--display);color:var(--gold);font-size:28px;font-variant-numeric:tabular-nums}
+.calc-locked{position:relative;border-radius:10px;overflow:hidden;border:1px dashed var(--line)}
+.calc-locked table{width:100%;border-collapse:collapse;font-size:13px;filter:blur(5px);user-select:none}
+.calc-locked td,.calc-locked th{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left}
+.calc-lock{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:rgba(11,19,36,.55);text-align:center;padding:12px}
+.calc-lock p{margin:0;color:var(--ink);font-weight:600}
+.calc-lock .btn{flex:none;width:auto}
+@media (max-width:860px){.teaser-grid,.calc-row,.calc-out{grid-template-columns:1fr}}
+</style>
+<style>
+.path-list{margin:0;padding-left:20px;display:grid;gap:8px;color:var(--body);font-size:16px}
+.path-fine{font-size:14px;color:var(--muted)}
+.path-fine a{color:var(--gold);text-decoration:underline}
+.paths .kicker{font-size:12px;font-weight:700;letter-spacing:.18em;color:var(--gold)}
+</style>
 
 <section class="ask-band" aria-labelledby="ask-h"><div class="wrap">
 <div class="ask-card">
@@ -96,13 +152,7 @@
 <a data-slot class="more-item home-news-card" href="/insights.html#team"><div class="insight-meta"><span class="outlet">Commercial Observer</span><span>October 2026</span></div><h3>Here Are the Opportunity Zone Tax Changes Investors Must Know</h3><p>Blake Christian and Abi Yanke on the year-end OZ 1.0 inclusion and planning for OZ 2.0.</p><span class="more-go">Read the takeaways →</span></a>
 </div></div>
 </div></section>
-<section class="section"><div class="wrap">
-<div class="section-head"><span class="eyebrow">Choose your path</span><h2>Built for both sides of the deal</h2></div>
-<div class="grid-3" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">
-<a class="card" href="/investors.html"><span class="kicker">INVESTORS AND ADVISORS</span><h3>Find Opportunity Zone properties in one place</h3><p>Browse OZ properties, see where each sits on the OZ 1.0 and 2.0 map, and connect directly with the brokers behind them. Always free for investors.</p><span class="more">Learn more →</span></a>
-<a class="card" href="/brokers.html"><span class="kicker">BROKERS AND OWNERS</span><h3>List your OZ property in front of investors</h3><p>Get a free OZ 1.0 and 2.0 check on any address and put your listing in front of investors with capital gains to place. Inquiries come straight to you.</p><span class="more">Learn more →</span></a>
-</div>
-</div></section>
+
 <section class="section-navy"><div class="wrap cta-row">
 <div class="copy"><h2>Put your gains to work.</h2><p>Explore the map, browse the marketplace, and find your next Opportunity Zone investment.</p></div>
 <div class="btns"><a class="btn btn-gold" href="/launch">Launch Marketplace</a><a class="btn btn-light" href="mailto:info@ozintelpro.com">Contact Us</a></div>

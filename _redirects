@@ -9,8 +9,8 @@
 /netlify/*                 /404.html          404!
 /netlify.toml              /404.html          404!
 # Dec 3, 2026: two audience pages (For Investors, For Brokers & Owners). Old pages redirect.
-/fund-managers.html        /                  301
-/fund-managers             /                  301
-/property-managers.html    /brokers.html      301
-/property-managers         /brokers.html      301
+/fund-managers.html        /                  301!
+/fund-managers             /                  301!
+/property-managers.html    /brokers.html      301!
+/property-managers         /brokers.html      301!
 /brokers                   /brokers.html      200
