@@ -68,7 +68,7 @@
 <span class="eyebrow">For Brokers &amp; Owners</span>
 <h1>The marketplace built for Opportunity Zone buyers</h1>
 <p class="lede">On general listing sites, your OZ property is one listing among thousands, and buyers have to work out on their own whether it qualifies. On OZ Intel Pro, every visitor came looking for an Opportunity Zone property, and every listing shows its OZ status up front.</p>
-<span class="founding"><span class="dot"></span>Founding 50: only 13 free spots left</span>
+<span class="founding"><span class="dot"></span>Founding 50: only <span class="spotsLeft">29</span> free spots left</span>
 <div class="btns" style="margin-top:8px"><a class="btn btn-primary" href="https://market.ozintelpro.com/submit.html?src=site-pm">List a property</a><a class="btn btn-outline" href="#pricing">See pricing</a></div>
 </div></section>
 
@@ -103,7 +103,7 @@
 <tr><td>OZ status</td><td>Buyer has to check it themselves</td><td class="us">Screened against OZ 1.0 and 2.0, shown on every listing</td></tr>
 <tr><td>OZ tools</td><td>None</td><td class="us">OZ map, OZ 2.0 and rural filters, OZ calculator</td></tr>
 <tr><td>Setup</td><td>You build the listing</td><td class="us">Send an address, we build it</td></tr>
-<tr><td>Cost</td><td>Paid placements and upgrades</td><td class="us">Free through March 31 for the first 50</td></tr>
+<tr><td>Cost</td><td>Paid placements and upgrades</td><td class="us">Free through March 31 for the first 50 OZ 2.0 properties</td></tr>
 </tbody></table>
 </div></section>
 
@@ -118,16 +118,16 @@
 <section class="section" id="pricing"><div class="wrap">
 <span class="eyebrow">Pricing</span><h2>Simple pricing for property listings</h2>
 <div class="price-grid">
-<div class="price feat"><span class="tag">First 50 properties · only 13 left</span><div class="amt">Free</div><p>Through March 31, 2027. Then $49 a month per property, locked in. Only the first 50 keep the $49 rate after March.</p></div>
+<div class="price feat"><span class="tag">First 50 OZ 2.0 properties · only <span class="spotsLeft">29</span> left</span><div class="amt">Free</div><p>Through March 31, 2027. Then $49 a month per property, locked in. Only the first 50 keep the $49 rate after March. OZ 1.0 only listings don't use a spot.</p></div>
 <div class="price"><span class="tag">Launch rate</span><div class="amt">$49<small> / month per property</small></div><p>For listings 51 and up, January 1 through March 31, 2027. Free through December 31, 2026, then $99 a month starting April 1.</p></div>
-<div class="price"><span class="tag">Standard</span><div class="amt">$99<small> / month per property</small></div><p>Starting April 1, 2027, for every property outside the first 50.</p></div>
+<div class="price"><span class="tag">Standard</span><div class="amt">$99<small> / month per property</small></div><p>Starting April 1, 2027, for every property outside the Founding 50.</p></div>
 </div>
 <p class="price-note">Every listing gets a preliminary OZ 1.0 and OZ 2.0 screen, a pin on the marketplace map, and every buyer inquiry forwarded to you. We confirm your rate before anything is charged. Cancel anytime. Investors never pay, and we don't take a fee on any transaction.</p>
 <div class="btns" style="margin-top:22px"><a class="btn btn-primary" href="https://market.ozintelpro.com/submit.html?src=site-pricing">List a property</a><a class="btn btn-outline" href="mailto:fbassi@ozintelpro.com">Talk to Francesco</a></div>
 </div></section>
 <section class="section section-cream"><div class="wrap faq">
 <div class="section-head"><span class="eyebrow">Questions</span><h2>Before you list</h2></div>
-<details><summary>What does it cost after March 31?</summary><p>Founding listings, the first 50 properties, move to $49 a month per property, locked in. Every other listing is $99 a month starting April 1, 2027. We confirm your rate before anything is charged, and you can cancel anytime.</p></details>
+<details><summary>What does it cost after March 31?</summary><p>Founding listings, the first 50 OZ 2.0 properties, move to $49 a month per property, locked in. Every other listing is $99 a month starting April 1, 2027. We confirm your rate before anything is charged, and you can cancel anytime.</p></details>
 <details><summary>Do you take a commission?</summary><p>No. Inquiries go straight to you, and we take no fee on any transaction. Investors never pay to use the marketplace.</p></details>
 <details><summary>My property is in an OZ 1.0 tract only. Can I list it?</summary><p>Yes, through December 31, 2026. OZ 1.0 purchases generally need to close by year end, so those listings come down then. OZ 2.0 properties stay listed into 2027.</p></details>
 <details><summary>Is the OZ screen a guarantee?</summary><p>No. It's a preliminary screen against the official maps to help buyers start their diligence. Buyers should confirm with their own tax advisors.</p></details>
@@ -169,5 +169,6 @@
 <script src="/assets/assistant.js" defer></script>
 <script src="/assets/contact.js" defer></script>
 <script src="/assets/news.js" defer></script>
+<script>(function(){var s=document.createElement("script");s.src="https://market.ozintelpro.com/listings.js";s.onload=function(){try{var B=(typeof BILLING!=="undefined"&&BILLING.founding)||50;var used=ALL_LISTINGS.filter(function(l){return !l.fund&&l.spot&&l.spot<=B}).length;if(!used)return;var left=Math.max(0,B-used);document.querySelectorAll(".spotsLeft").forEach(function(e){e.textContent=left})}catch(e){}};document.head.appendChild(s)})();</script>
 </body>
 </html>

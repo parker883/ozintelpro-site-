@@ -40,7 +40,7 @@
 <div class="btns" style="margin-top:auto"><a class="btn btn-primary" href="/launch">Browse the marketplace</a></div></div>
 <div class="card" style="border-color:rgba(201,162,39,.55)"><span class="kicker">BROKERS AND PROPERTY OWNERS</span><h3>Sell to buyers who only want OZ property</h3>
 <ul class="path-list"><li><b style="color:var(--ink)">Every visitor is an OZ buyer:</b> investors with gains, plus the CPAs and advisors behind them</li><li><b style="color:var(--ink)">OZ status shown up front,</b> so buyers skip the research and call you</li><li><b style="color:var(--ink)">Send an address, we build the listing.</b> Inquiries come straight to you, no commission</li></ul>
-<p class="path-fine"><span style="display:inline-flex;align-items:center;gap:8px;color:var(--ink);font-weight:600"><span style="width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(201,162,39,.2)"></span>Founding 50: only 13 free spots left</span><br>Free through March 31, 2027, then $49/month locked in. <a href="/brokers.html#pricing">See pricing</a></p>
+<p class="path-fine"><span style="display:inline-flex;align-items:center;gap:8px;color:var(--ink);font-weight:600"><span style="width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(201,162,39,.2)"></span>Founding 50: only <span class="spotsLeft">29</span> free spots left</span><br>Free through March 31, 2027, then $49/month locked in. <a href="/brokers.html#pricing">See pricing</a></p>
 <div class="btns" style="margin-top:auto"><a class="btn btn-primary" href="https://market.ozintelpro.com/submit.html?src=site-home">List a property</a><a class="btn btn-light" href="/brokers.html?src=site-home">Why list with us</a></div></div>
 </div>
 </div></section>
@@ -190,5 +190,6 @@ g.addEventListener('input',c);y.addEventListener('change',c);g.addEventListener(
 <script src="/assets/assistant.js" defer></script>
 <script src="/assets/contact.js" defer></script>
 <script src="/assets/news.js" defer></script>
+<script>(function(){var s=document.createElement("script");s.src="https://market.ozintelpro.com/listings.js";s.onload=function(){try{var B=(typeof BILLING!=="undefined"&&BILLING.founding)||50;var used=ALL_LISTINGS.filter(function(l){return !l.fund&&l.spot&&l.spot<=B}).length;if(!used)return;var left=Math.max(0,B-used);document.querySelectorAll(".spotsLeft").forEach(function(e){e.textContent=left})}catch(e){}};document.head.appendChild(s)})();</script>
 </body>
 </html>
