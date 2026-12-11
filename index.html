@@ -55,7 +55,6 @@
 <span class="eyebrow">Sneak peek: OZ calculator</span>
 <h2 id="teaser-h">What could an Opportunity Zone do with your gain?</h2>
 <p class="lede">Enter a gain to see a quick estimate. The full calculator, with your state, year by year detail and an OZ 1.0 vs 2.0 comparison, is free inside the marketplace.</p>
-<p class="path-fine">Illustrative estimate only, not tax advice. Uses the top federal rate on long term gains (20% plus 3.8%) and assumes 7% annual growth for ten years. Your CPA can tell you how this applies to you.</p>
 </div>
 <div class="card calc-card">
 <div class="calc-row">
@@ -72,6 +71,7 @@
 </div>
 <p class="path-fine" id="tnote">Gains from 2026 invested on or after January 1, 2027 fall under OZ 2.0.</p>
 </div>
+<p class="path-fine teaser-fine">Illustrative estimate only, not tax advice. Uses the top federal rate on long term gains (20% plus 3.8%) and assumes 7% annual growth for ten years. Your CPA can tell you how this applies to you.</p>
 </div></section>
 <script>
 (function(){var g=document.getElementById('tg'),y=document.getElementById('ty');if(!g)return;
@@ -96,6 +96,10 @@ g.addEventListener('input',c);y.addEventListener('change',c);g.addEventListener(
 .calc-lock{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:rgba(11,19,36,.55);text-align:center;padding:12px}
 .calc-lock p{margin:0;color:var(--ink);font-weight:600}
 .calc-lock .btn{flex:none;width:auto}
+.teaser-grid{grid-template-columns:1fr;gap:24px}.teaser-copy{max-width:760px}
+.calc-card{display:grid;grid-template-columns:1fr 1fr;gap:16px 20px;align-items:end}
+.calc-card .calc-locked,.calc-card #tnote{grid-column:1 / -1}.teaser-fine{margin-top:-8px}
+@media (max-width:860px){.calc-card{grid-template-columns:1fr}}
 @media (max-width:860px){.teaser-grid,.calc-row,.calc-out{grid-template-columns:1fr}}
 </style>
 <style>
