@@ -71,13 +71,13 @@
 </div>
 <p class="path-fine" id="tnote">Gains from 2026 invested on or after January 1, 2027 fall under OZ 2.0.</p>
 </div>
-<p class="path-fine teaser-fine">Illustrative estimate only, not tax advice. Uses the top federal rate on long term gains (20% plus 3.8%) and assumes 7% annual growth for ten years. Your CPA can tell you how this applies to you.</p>
+<p class="path-fine teaser-fine">Illustrative estimate only, not tax advice. Uses the top federal rate on long term gains (20% plus 3.8%) and assumes 5% annual growth for ten years. Your CPA can tell you how this applies to you.</p>
 </div></section>
 <script>
 (function(){var g=document.getElementById('tg'),y=document.getElementById('ty');if(!g)return;
 function n(){return parseFloat(String(g.value).replace(/[^0-9.]/g,''))||0}
 function m(x){return '$'+Math.round(x).toLocaleString('en-US')}
-function c(){var v=n();document.getElementById('to1').textContent=m(v*0.238);document.getElementById('to2').textContent=m(v*(Math.pow(1.07,10)-1));document.getElementById('tnote').hidden=y.value!=='2026'}
+function c(){var v=n();document.getElementById('to1').textContent=m(v*0.238);document.getElementById('to2').textContent=m(v*(Math.pow(1.05,10)-1));document.getElementById('tnote').hidden=y.value!=='2026'}
 g.addEventListener('input',c);y.addEventListener('change',c);g.addEventListener('blur',function(){g.value=n().toLocaleString('en-US')});c();})();
 </script>
 <style>
@@ -97,7 +97,7 @@ g.addEventListener('input',c);y.addEventListener('change',c);g.addEventListener(
 .calc-lock p{margin:0;color:var(--ink);font-weight:600}
 .calc-lock .btn{flex:none;width:auto}
 .teaser-grid{grid-template-columns:1fr;gap:24px}.teaser-copy{max-width:760px}
-.calc-card{display:grid;grid-template-columns:1fr 1fr;gap:16px 20px;align-items:end}
+.calc-card{display:grid;grid-template-columns:1fr 1fr;gap:16px 20px;align-items:stretch}.calc-card>.calc-row{align-self:center}
 .calc-card .calc-locked,.calc-card #tnote{grid-column:1 / -1}.teaser-fine{margin-top:-8px}
 @media (max-width:860px){.calc-card{grid-template-columns:1fr}}
 @media (max-width:860px){.teaser-grid,.calc-row,.calc-out{grid-template-columns:1fr}}
